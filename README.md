@@ -15,14 +15,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DwennK/Transcript-IASwiss/releases/download/v0.5.0/Microwest-Whisper-windows.exe"><strong>Download for Windows x64</strong></a>
+  <a href="https://github.com/DwennK/Transcript-IASwiss/releases/latest/download/Transcript-IASwiss-windows.exe"><strong>Download for Windows x64</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/DwennK/Transcript-IASwiss/releases/download/v0.5.0/Microwest-Whisper-mac.dmg"><strong>Download for Mac (Apple Silicon)</strong></a>
+  <a href="https://github.com/DwennK/Transcript-IASwiss/releases/latest/download/Transcript-IASwiss-mac.dmg"><strong>Download for Mac (Apple Silicon)</strong></a>
 </p>
 
 <p align="center">
-  <img src="docs/images/transcript-review.png" width="100%" alt="The Results screen shows five timestamped passages from a sample field recording, with audio playback, search, editing, and export controls."><br>
-  <sub>A sample transcript in the French-language interface. Click a time in the left column to listen from that point.</sub>
+  <img src="docs/images/transcript-review.png" width="100%" alt="Transcript - IASwiss highlights the current passage in a French sample transcript as the recording plays."><br>
+  <sub>The highlighted passage follows playback. Click a timestamp to listen from that point.</sub>
 </p>
 
 <p align="center">
@@ -31,8 +31,6 @@
   <a href="#review-and-export">Review and export</a> ·
   <a href="#build-from-source">Build from source</a>
 </p>
-
-> The instructions below describe the current source on `main`. The installers above are for v0.5.0, published as Microwest Whisper. See the [latest published release](https://github.com/DwennK/Transcript-IASwiss/releases/latest).
 
 ## Your first transcript
 
