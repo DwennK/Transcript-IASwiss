@@ -711,7 +711,7 @@ function App() {
         <div className="brand">
           <img className="brand-icon" src={appIcon} alt="" width={46} height={46} />
           <div>
-            <strong>Microwest <span className="brand-product">Whisper</span></strong>
+            <strong>Transcript <span className="brand-product">- IASwiss</span></strong>
             <span>{t("Transcription locale")}</span>
           </div>
         </div>
@@ -748,7 +748,7 @@ function App() {
       <section className="workspace">
         <header className="topbar">
           <div>
-            <p className="eyebrow">Microwest Whisper</p>
+            <p className="eyebrow">Transcript - IASwiss</p>
             <h1>{booting ? t("Bienvenue") : t(steps[activeStep])}</h1>
           </div>
           <div className="status-area">

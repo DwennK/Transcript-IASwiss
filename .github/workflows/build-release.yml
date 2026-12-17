@@ -78,7 +78,7 @@ jobs:
             os: macos-15
             target: aarch64-apple-darwin
             platform: macos-aarch64
-            artifact: microwest-whisper-macos-arm64
+            artifact: transcript-iaswiss-macos-arm64
             paths: |
               src-tauri/target/aarch64-apple-darwin/release/bundle/macos/*.app.tar.gz
               src-tauri/target/aarch64-apple-darwin/release/bundle/macos/*.app.tar.gz.sig
@@ -87,7 +87,7 @@ jobs:
             os: windows-2025
             target: x86_64-pc-windows-msvc
             platform: windows-x86_64
-            artifact: microwest-whisper-windows-x64
+            artifact: transcript-iaswiss-windows-x64
             paths: |
               src-tauri/target/x86_64-pc-windows-msvc/release/bundle/nsis/*.exe
               src-tauri/target/x86_64-pc-windows-msvc/release/bundle/nsis/*.exe.sig
@@ -147,7 +147,7 @@ jobs:
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
-          $binary = [IO.File]::ReadAllBytes('src-tauri/target/x86_64-pc-windows-msvc/release/microwest-whisper.exe')
+          $binary = [IO.File]::ReadAllBytes('src-tauri/target/x86_64-pc-windows-msvc/release/transcript-iaswiss.exe')
           $peOffset = [BitConverter]::ToInt32($binary, 0x3c)
           $subsystem = [BitConverter]::ToUInt16($binary, $peOffset + 24 + 68)
           if ($subsystem -ne 2) { throw "Expected Windows GUI subsystem (2), got $subsystem" }
@@ -156,9 +156,9 @@ jobs:
         if: runner.os == 'macOS'
         shell: bash
         run: |
-          app="src-tauri/target/aarch64-apple-darwin/release/bundle/macos/Microwest Whisper.app"
+          app="src-tauri/target/aarch64-apple-darwin/release/bundle/macos/Transcript - IASwiss.app"
           codesign --verify --deep --strict --verbose=2 "$app"
-          test "$(lipo -archs "$app/Contents/MacOS/microwest-whisper")" = arm64
+          test "$(lipo -archs "$app/Contents/MacOS/transcript-iaswiss")" = arm64
           native="$app/Contents/Resources/engine/whispercpp/bin/macos-aarch64/ffmpeg"
           codesign --verify --strict "$native"
           test "$(lipo -archs "$native")" = arm64

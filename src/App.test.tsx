@@ -100,7 +100,7 @@ describe("App", () => {
 
       if (command === "app_diagnostics") {
         return Promise.resolve({
-          name: "Microwest Whisper",
+          name: "Transcript - IASwiss",
           version: "0.2.3",
           backend: "sherpa-onnx",
           platform: "macos",

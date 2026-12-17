@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/app-icon-small.png" width="104" height="104" alt="Microwest Whisper app icon">
+  <img src="assets/app-icon-small.png" width="104" height="104" alt="Transcript - IASwiss app icon">
 </p>
 
-<h1 align="center">Microwest Whisper</h1>
+<h1 align="center">Transcript - IASwiss</h1>
 
 <p align="center">
   <strong>Transcribe recordings on your computer with Parakeet Ultra.</strong><br>
@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DwennK/Microwest-whisper/releases/latest"><img alt="Latest GitHub release" src="https://img.shields.io/github/v/release/DwennK/Microwest-whisper?style=flat-square&amp;color=22675d"></a>
-  <a href="https://github.com/DwennK/Microwest-whisper/actions/workflows/build-release.yml"><img alt="Build and release workflow status" src="https://github.com/DwennK/Microwest-whisper/actions/workflows/build-release.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/DwennK/Transcript-IASwiss/releases/latest"><img alt="Latest GitHub release" src="https://img.shields.io/github/v/release/DwennK/Transcript-IASwiss?style=flat-square&amp;color=22675d"></a>
+  <a href="https://github.com/DwennK/Transcript-IASwiss/actions/workflows/build-release.yml"><img alt="Build and release workflow status" src="https://github.com/DwennK/Transcript-IASwiss/actions/workflows/build-release.yml/badge.svg?branch=main"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DwennK/Microwest-whisper/releases/latest/download/Microwest-Whisper-windows.exe"><strong>Download for Windows x64</strong></a>
+  <a href="https://github.com/DwennK/Transcript-IASwiss/releases/download/v0.5.0/Microwest-Whisper-windows.exe"><strong>Download for Windows x64</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/DwennK/Microwest-whisper/releases/latest/download/Microwest-Whisper-mac.dmg"><strong>Download for Mac (Apple Silicon)</strong></a>
+  <a href="https://github.com/DwennK/Transcript-IASwiss/releases/download/v0.5.0/Microwest-Whisper-mac.dmg"><strong>Download for Mac (Apple Silicon)</strong></a>
 </p>
 
 <p align="center">
@@ -32,18 +32,18 @@
   <a href="#build-from-source">Build from source</a>
 </p>
 
-> The instructions below describe the current source on `main`. The linked installers are for the [latest published release](https://github.com/DwennK/Microwest-whisper/releases/latest).
+> The instructions below describe the current source on `main`. The installers above are for v0.5.0, published as Microwest Whisper. See the [latest published release](https://github.com/DwennK/Transcript-IASwiss/releases/latest).
 
 ## Your first transcript
 
-1. Install the app and activate your **IA Swiss license**. If you already have Microwest Whisper, click **Update** in the top right to install the latest release.
+1. Install the app and activate your **IA Swiss license**. If you already have Transcript - IASwiss, click **Update** in the top right to install the latest release.
 2. Open **Audio** and choose a recording. MP3, M4A, WAV, FLAC, OGG, WebM, and MP4 are supported. Pick the folder where you want the transcript saved.
 3. Download **Parakeet Ultra** when prompted (about 640 MiB), then click **Transcribe**. The installer includes the transcription engine and FFmpeg.
 4. Open **Results** to review the text alongside the audio. Your output folder already contains the full transcript and subtitles.
 
 Audio processing runs locally. You need an internet connection to activate your license and download a model. Once the model is installed, you can transcribe offline while your cached license is valid.
 
-For Windows SmartScreen or macOS Gatekeeper prompts, see the [installation guide](docs/RELEASE_INSTALLATION.md). Each release includes signed update packages and [SHA-256 checksums](https://github.com/DwennK/Microwest-whisper/releases/latest/download/SHA256SUMS.txt).
+For Windows SmartScreen or macOS Gatekeeper prompts, see the [installation guide](docs/RELEASE_INSTALLATION.md). Each release includes signed update packages and [SHA-256 checksums](https://github.com/DwennK/Transcript-IASwiss/releases/latest/download/SHA256SUMS.txt).
 
 ## Model and languages
 
@@ -79,8 +79,8 @@ The desktop app uses Tauri 2, React, and Rust. FFmpeg converts the input to 16 k
 Install the [Tauri prerequisites for your platform](https://v2.tauri.app/start/prerequisites/), Node.js with npm, stable Rust, Python 3, CMake, and a C++ toolchain. The release workflow uses Node.js 26 and Python 3.15.
 
 ```sh
-git clone https://github.com/DwennK/Microwest-whisper.git
-cd Microwest-whisper
+git clone https://github.com/DwennK/Transcript-IASwiss.git
+cd Transcript-IASwiss
 npm ci
 python3 scripts/fetch-whispercpp-binaries.py
 npm run dev

@@ -1,9 +1,9 @@
 # Auto-update GitHub Releases
 
-Microwest Whisper utilise le plugin updater Tauri v2 avec un manifeste statique publie sur GitHub Releases:
+Transcript - IASwiss utilise le plugin updater Tauri v2 avec un manifeste statique publie sur GitHub Releases:
 
 ```text
-https://github.com/DwennK/Microwest-whisper/releases/latest/download/latest.json
+https://github.com/DwennK/Transcript-IASwiss/releases/latest/download/latest.json
 ```
 
 L'app embarque la cle publique Tauri dans `src-tauri/tauri.conf.json`. Les artefacts updater sont signes pendant les builds de release seulement, pas pendant les builds de validation sur `main`.

@@ -31,14 +31,14 @@ export function AboutScreen({
 }: AboutScreenProps) {
   return (
     <section className="screen about-screen">
-      <header className="about-brand"><img src={appIcon} alt="" width={80} height={80} /><div><h2>Microwest Whisper</h2><p>{t("Votre audio devient du texte, sur votre ordinateur.")}</p><span>{t("Version")} {appInfo?.version ?? t("détection…")}</span></div></header>
+      <header className="about-brand"><img src={appIcon} alt="" width={80} height={80} /><div><h2>Transcript - IASwiss</h2><p>{t("Votre audio devient du texte, sur votre ordinateur.")}</p><span>{t("Version")} {appInfo?.version ?? t("détection…")}</span></div></header>
       <div className="two-column">
       <div className="primary-panel">
         <SectionTitle icon={<Info size={20} />} title={t("Application")} />
         <dl className="details">
           <div>
             <dt>{t("Application")}</dt>
-            <dd>{appInfo ? `${appInfo.name} ${appInfo.version}` : "Microwest Whisper"}</dd>
+            <dd>{appInfo ? `${appInfo.name} ${appInfo.version}` : "Transcript - IASwiss"}</dd>
           </div>
           <div>
             <dt>{t("Moteur de transcription")}</dt>

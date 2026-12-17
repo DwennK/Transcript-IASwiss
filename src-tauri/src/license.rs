@@ -450,7 +450,7 @@ fn save_success(
         json!(payload
             .get("productName")
             .and_then(Value::as_str)
-            .unwrap_or("Microwest Whisper")),
+            .unwrap_or("Transcript - IASwiss")),
     );
     object.insert(
         "product_slug".to_string(),

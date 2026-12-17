@@ -40,5 +40,5 @@ fn main() {
             transcription::cancel_transcription,
         ])
         .run(tauri::generate_context!())
-        .expect("error while running Microwest Whisper");
+        .expect("error while running Transcript - IASwiss");
 }

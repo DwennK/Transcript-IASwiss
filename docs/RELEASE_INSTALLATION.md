@@ -1,7 +1,7 @@
 ## Téléchargements
 
-- **Mac Apple Silicon (M1 et suivants)** : `Microwest-Whisper-mac.dmg`.
-- **Windows x64 (Intel/AMD 64 bits)** : `Microwest-Whisper-windows.exe`.
+- **Mac Apple Silicon (M1 et suivants)** : `Transcript-IASwiss-mac.dmg`.
+- **Windows x64 (Intel/AMD 64 bits)** : `Transcript-IASwiss-windows.exe`.
 
 Les nouvelles releases ne proposent plus d'installateur Linux ni de build Mac Intel. Les anciennes releases restent disponibles.
 

@@ -3,7 +3,7 @@ import { basename, join, resolve } from "node:path";
 
 const artifactsDir = resolve(process.argv[2] ?? "release-artifacts");
 const tagName = process.env.TAG_NAME ?? process.env.GITHUB_REF_NAME;
-const repository = process.env.GITHUB_REPOSITORY ?? "DwennK/Microwest-whisper";
+const repository = process.env.GITHUB_REPOSITORY ?? "DwennK/Transcript-IASwiss";
 
 if (!tagName) {
   throw new Error("TAG_NAME or GITHUB_REF_NAME is required to generate latest.json");
@@ -49,7 +49,7 @@ for (const target of ["darwin-aarch64", "windows-x86_64"]) {
 
 const manifest = {
   version,
-  notes: `Microwest Whisper ${version}`,
+  notes: `Transcript - IASwiss ${version}`,
   pub_date: new Date().toISOString(),
   platforms: Object.fromEntries(
     [...platforms.entries()]
@@ -85,8 +85,8 @@ function walk(root) {
 
 function platformTarget(artifactPath) {
   const name = basename(artifactPath);
-  if (name === "Microwest-Whisper-windows.exe") return "windows-x86_64";
-  if (name === "Microwest-Whisper-mac.app.tar.gz") return "darwin-aarch64";
+  if (name === "Transcript-IASwiss-windows.exe") return "windows-x86_64";
+  if (name === "Transcript-IASwiss-mac.app.tar.gz") return "darwin-aarch64";
   return null;
 }
 

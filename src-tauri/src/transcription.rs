@@ -198,7 +198,7 @@ pub fn model_status(app: AppHandle) -> model_assets::ModelInventory {
 pub fn app_diagnostics(app: AppHandle) -> AppDiagnostics {
     let status = build_engine_status(Some(&app));
     AppDiagnostics {
-        name: "Microwest Whisper".to_string(),
+        name: "Transcript - IASwiss".to_string(),
         version: env!("CARGO_PKG_VERSION").to_string(),
         backend: status.backend.clone(),
         platform: env::consts::OS.to_string(),
@@ -211,7 +211,7 @@ pub fn app_diagnostics(app: AppHandle) -> AppDiagnostics {
             .to_string(),
         license_state_path: license::license_state_path().to_string_lossy().to_string(),
         update_endpoint:
-            "https://github.com/DwennK/Microwest-whisper/releases/latest/download/latest.json"
+            "https://github.com/DwennK/Transcript-IASwiss/releases/latest/download/latest.json"
                 .to_string(),
     }
 }

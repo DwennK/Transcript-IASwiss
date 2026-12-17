@@ -2,7 +2,7 @@
 
 ## Statut
 
-La diarisation n'est pas incluse dans la version actuelle de Microwest Whisper. Les exports supportes contiennent les segments horodatés de Parakeet Ultra sans étiquette de locuteur.
+La diarisation n'est pas incluse dans la version actuelle de Transcript - IASwiss. Les exports supportes contiennent les segments horodatés de Parakeet Ultra sans étiquette de locuteur.
 
 Les fichiers locaux nommes `whisperx.json`, `speaker-turns.*` ou `speaker-segments.srt` dans `output/` ou `work/` sont des artefacts de prototypes historiques. Ils sont hors Git, hors contrat produit et ne doivent pas etre presentes comme une fonctionnalite livree.
 

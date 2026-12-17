@@ -178,7 +178,7 @@ fn root_rels_xml() -> &'static str {
 fn app_props_xml() -> &'static str {
     r#"<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">
-  <Application>Microwest Whisper</Application>
+  <Application>Transcript - IASwiss</Application>
 </Properties>"#
 }
 
@@ -187,8 +187,8 @@ fn core_props_xml() -> String {
         r#"<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <dc:title>Transcription</dc:title>
-  <dc:creator>Microwest Whisper</dc:creator>
-  <cp:lastModifiedBy>Microwest Whisper</cp:lastModifiedBy>
+  <dc:creator>Transcript - IASwiss</dc:creator>
+  <cp:lastModifiedBy>Transcript - IASwiss</cp:lastModifiedBy>
   <dcterms:created xsi:type="dcterms:W3CDTF">{}</dcterms:created>
   <dcterms:modified xsi:type="dcterms:W3CDTF">{}</dcterms:modified>
 </cp:coreProperties>"#,

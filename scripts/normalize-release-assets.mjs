@@ -8,9 +8,9 @@ if (!existsSync(artifactsDir)) {
 }
 
 const rules = [
-  { test: (name) => name.endsWith(".app.tar.gz"), output: "Microwest-Whisper-mac.app.tar.gz" },
-  { test: (name) => name.endsWith(".dmg"), output: "Microwest-Whisper-mac.dmg" },
-  { test: (name) => name.endsWith(".exe"), output: "Microwest-Whisper-windows.exe" },
+  { test: (name) => name.endsWith(".app.tar.gz"), output: "Transcript-IASwiss-mac.app.tar.gz" },
+  { test: (name) => name.endsWith(".dmg"), output: "Transcript-IASwiss-mac.dmg" },
+  { test: (name) => name.endsWith(".exe"), output: "Transcript-IASwiss-windows.exe" },
 ];
 
 const renamed = [];

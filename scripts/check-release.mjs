@@ -50,13 +50,13 @@ function artifacts(t, { windows = true, mac = true } = {}) {
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   // Illustrative bytes only: CI and downloaded release verification check real bundles.
   for (const name of [
-    ...(mac ? ["Microwest Whisper_0.3.4_aarch64.app.tar.gz"] : []),
-    ...(windows ? ["Microwest Whisper_0.3.4_x64-setup.exe"] : []),
+    ...(mac ? ["Transcript - IASwiss_0.3.4_aarch64.app.tar.gz"] : []),
+    ...(windows ? ["Transcript - IASwiss_0.3.4_x64-setup.exe"] : []),
   ]) {
     writeFileSync(join(dir, name), "test-artifact");
     writeFileSync(join(dir, `${name}.sig`), `test-signature-for-${name}`);
   }
-  writeFileSync(join(dir, "Microwest Whisper_0.3.4_aarch64.dmg"), "test-dmg");
+  writeFileSync(join(dir, "Transcript - IASwiss_0.3.4_aarch64.dmg"), "test-dmg");
   const normalized = run("normalize-release-assets.mjs", [dir]);
   assert.equal(normalized.status, 0, normalized.stderr);
   return dir;
@@ -64,7 +64,7 @@ function artifacts(t, { windows = true, mac = true } = {}) {
 
 function manifest(dir) {
   return run("generate-updater-manifest.mjs", [dir], {
-    TAG_NAME: `v${version}`, GITHUB_REPOSITORY: "DwennK/Microwest-whisper",
+    TAG_NAME: `v${version}`, GITHUB_REPOSITORY: "DwennK/Transcript-IASwiss",
   });
 }
 
@@ -79,7 +79,7 @@ test("normalized assets keep matching signatures and publish only the two suppor
     const name = decodeURIComponent(new URL(platform.url).pathname.split("/").pop());
     assert.ok(existsSync(join(dir, name)));
     assert.equal(platform.signature, readFileSync(join(dir, `${name}.sig`), "utf8"));
-    assert.ok(platform.url.startsWith(`https://github.com/DwennK/Microwest-whisper/releases/download/v${version}/`));
+    assert.ok(platform.url.startsWith(`https://github.com/DwennK/Transcript-IASwiss/releases/download/v${version}/`));
   }
 });
 
@@ -93,7 +93,7 @@ for (const missing of ["mac", "windows"]) {
 
 test("manifest rejects empty, orphaned and Linux signatures", (t) => {
   const dir = artifacts(t);
-  const signature = join(dir, "Microwest-Whisper-windows.exe.sig");
+  const signature = join(dir, "Transcript-IASwiss-windows.exe.sig");
   writeFileSync(signature, " \n");
   assert.match(manifest(dir).stderr, /Empty updater signature/);
   writeFileSync(signature, "test-signature");
